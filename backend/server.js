@@ -102,4 +102,5 @@ app.post('/api/quizzes/:id/submit', async (req, res) => {
 })
 
 
-app.listen(5000, () => console.log('Backend running on port 5000'))
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => console.log(`Backend running on port ${PORT}`));

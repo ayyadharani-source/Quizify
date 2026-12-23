@@ -10,7 +10,8 @@ app.use(cors())
 app.use(express.json())
 
 // MongoDB Connect
-mongoose.connect('mongodb+srv://ayyadharani_db_user:dharani123@cluster0.ulkh4me.mongodb.net/quizify')
+require('dotenv').config()
+mongoose.connect(process.env.MONGO_URI)
   .then(() => console.log('MongoDB Connected'))
   .catch(err => console.log(err))
 

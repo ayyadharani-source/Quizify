@@ -11,7 +11,7 @@ function App() {
   const [finished, setFinished] = useState(false)
 
   useEffect(() => {
-    fetch('https://quizify-backend-zlk7.onrender.com/api/quizzes')
+    fetch('https://quizify-backend-z1k7.onrender.com/api/quizzes')
       .then(res => res.json())
       .then(data => setQuizzes(data))
   }, [])
